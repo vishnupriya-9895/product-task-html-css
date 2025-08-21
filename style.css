@@ -1,0 +1,98 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.first img {
+  height: 451px;
+  width: 492px;
+  margin-left: 71px;
+}
+
+body {
+  background-image: url('./assest/backg.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.head {
+  text-shadow: violet 1px 3px;
+  text-align: center;
+  font-weight: 800px;
+  font-size: 70px;
+}
+.para1 {
+  width: 50%;
+  height: 372px;
+  text-align: center;
+  margin-top: 92px;
+}
+.first {
+  width: 40%;
+  height: 416px;
+}
+.first-content {
+  display: flex;
+  margin-top: 90px;
+}
+
+.para1 p {
+  margin-top: 12px;
+  font-family: "Solway", serif;
+}
+.para1 h1 {
+  font-family: "Inter", sans-serif;
+}
+.para1 h3 {
+  margin-top: 12px;
+  font-family: "Solway", serif;
+}
+.cart {
+  margin-left: 129px;
+  text-align: center;
+  margin-top: 18px;
+  font-family: "Solway", serif;
+  padding: 5px;
+  border-radius: 10px;
+  width: 472px;
+  height: 40px;
+  background-color: #ab33a6;
+  box-shadow: rgba(240, 46, 170, 0.4) -5px 5px,
+    rgba(240, 46, 170, 0.3) -10px 10px, rgba(240, 46, 170, 0.2) -15px 15px,
+    rgba(240, 46, 170, 0.1) -20px 20px, rgba(240, 46, 170, 0.05) -25px 25px;
+}
+.cart:hover {
+  background-image: linear-gradient(
+    to left,
+    rgb(139, 13, 153),
+    rgb(229, 82, 175)
+  );
+  cursor: pointer;
+}
+html {
+  scroll-behavior: smooth;
+}
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background-color: bisque;
+}
+::-webkit-scrollbar-thumb {
+  background-color: black;
+  border-radius: 10px;
+}
+section a {
+  float: right;
+}
+footer p{
+  text-align: center;
+  font-weight: 600;
+  margin-top: 70px;
+  
+}
+footer div{
+  float: right;
+  margin-right: 15px;
+}
+.icon-container{
+    border-radius: 1rem;
+}
